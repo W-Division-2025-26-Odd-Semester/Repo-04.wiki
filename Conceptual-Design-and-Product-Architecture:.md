@@ -1,4 +1,4 @@
-                                                   Activity 1
+                                                 Activity 1
 
 
 |TEAMS|                FUNCTIONS FROM USER PERSPECTIVE                  |            FUNCTIONS FROM DESIGNER PERSEPECTIVE              |
@@ -14,3 +14,14 @@
 |9|               |It should be easy access and long term use|
 |10|              |Automatically stops sorting when tray is full or jam detected|
 |11|              |Includes optical, inductive, and capacitive sensors for accurate detection|
+
+
+
+
+
+
+
+
+
+
+
