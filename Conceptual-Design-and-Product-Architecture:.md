@@ -1,4 +1,4 @@
-                                                    Activity 1
+                                                   Activity 1
 
 
 |TEAMS|                FUNCTIONS FROM USER PERSPECTIVE                  |            FUNCTIONS FROM DESIGNER PERSEPECTIVE              |
