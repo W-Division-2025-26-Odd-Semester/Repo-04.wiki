@@ -16,6 +16,8 @@ A = ½ (8 + 4) × 10
 
 A = ½ × 12 × 10 = 60 cm²
 
+
+|megha|patil|
 Volume of coin hopper:
 
 V₁ = A × thickness
@@ -115,3 +117,4 @@ V = 64 × 0.4 = 25.6 cm³
 EMBOIDED ENERGY
 = 24+1692+67+27+25.6
 =1835.6 J
+|megha|patil|
